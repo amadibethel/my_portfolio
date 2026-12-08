@@ -1,66 +1,576 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css ">
-    <link rel="icon" type="image/x-icon" href="./assets/Profile_Pic.png">
-    <title>Engr. Bethel Amadi</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bethel Amadi — AI Software &amp; Computer Systems Engineer, Agentic Automation Engineer, Product Architect and founder of Klonix Technologies.">
+  <meta name="author" content="Bethel Amadi">
+  <meta name="theme-color" content="#07111f">
+  <!-- Update canonical & og:url when moving to a custom domain -->
+  <link rel="canonical" href="https://amadibethel.github.io/my_portfolio/">
+
+  <meta property="og:title" content="Bethel Amadi — AI Systems &amp; Product Architecture">
+  <meta property="og:description" content="I design and engineer intelligent products, automation systems and software platforms for Africa and the world.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amadibethel.github.io/my_portfolio/">
+  <meta property="og:image" content="https://amadibethel.github.io/my_portfolio/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bethel Amadi — AI Systems &amp; Product Engineering">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@itsgodfada">
+  <meta name="twitter:title" content="Bethel Amadi — AI Systems &amp; Product Architecture">
+  <meta name="twitter:description" content="I design and engineer intelligent products, automation systems and software platforms for Africa and the world.">
+  <meta name="twitter:image" content="https://amadibethel.github.io/my_portfolio/assets/og-image.png">
+
+  <title>Bethel Amadi | AI Systems &amp; Product Engineering</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/Profile_Pic.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bethel Amadi",
+    "url": "https://amadibethel.github.io/my_portfolio/",
+    "image": "https://amadibethel.github.io/my_portfolio/assets/Profile_Pic.jpg",
+    "jobTitle": "AI Software & Computer Systems Engineer, Product Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Klonix Technologies",
+      "url": "https://klonix-tech.vercel.app"
+    },
+    "sameAs": [
+      "https://github.com/amadibethel",
+      "https://www.linkedin.com/in/amadibethel/",
+      "https://www.behance.net/amadibethel",
+      "https://x.com/itsgodfada",
+      "https://www.instagram.com/itsgodfada"
+    ]
+  }
+  </script>
 </head>
-
 <body>
-    <nav class="navbar">
-        <div class="brand-logo">
-            <a href="#"><img src="./assets/Profile_Pic.png" alt="icon"></a>
-            <h2>Engr. Bethel Amadi</h2>
-        </div>
-        <div class="nav-links"><a href="./about.html">About me</a><a
-                href="https://docs.google.com/document/d/1dJ9MQnVrw4k_G3I-qZ5xW0_Zk8SCUFosFQmf3d7vIWc/edit?tab=t.0"
-                target="_blank">My
-                resume</a><a href="./contact.html">Contact me</a></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Bethel Amadi home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ba-hdr-ink" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="48%" stop-color="#00e5ff"/>
+                <stop offset="100%" stop-color="#a78bfa"/>
+              </linearGradient>
+            </defs>
+            <path d="M10 54 L54 10" stroke="#00e5ff" stroke-opacity="0.18" stroke-width="1.4"/>
+            <g stroke="url(#ba-hdr-ink)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 46 V18 H25 C29.5 18 32 20.5 32 24.4 C32 27.6 29.6 30 25.8 30.6 C30.4 31.2 33 34 33 38.2 C33 42.8 29.6 46 24.6 46 H13 Z"/>
+              <path d="M13 30.8 H25"/>
+              <path d="M35.5 46 L44 18 L52.5 46"/>
+              <path d="M38.8 37 H49.6" stroke="#00e5ff"/>
+            </g>
+            <circle cx="52" cy="13.5" r="2.4" fill="#00e5ff"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>Bethel Amadi</strong>
+          <small>AI Systems &amp; Product Engineering</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact" class="nav-cta">Let's talk <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
-    <section class="hero-section">
+  </header>
 
-        <div class="marquee">
-            <marquee behavior="scroll" direction="left">Engr. Bethel Amadi, holds MTech in
-                Digital
-                Product Design, MEng in
-                Software and Computer Systems Engineering, MBA in Artificial Intelligence in Computer Programming, and
-                Doctorate in-view in
-                Artificial Intelligence and Machine Learning.</marquee>
+  <main id="main">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Building intelligent systems for the next decade</div>
+          <h1>I design the <span class="gradient-text">systems</span> others will depend on tomorrow.</h1>
+          <p class="hero-lede">
+            I’m <strong>Bethel Amadi</strong> — an AI Software &amp; Computer Systems Engineer, Agentic Automation Engineer and Product Architect building AI-powered products, intelligent workflows and scalable software systems.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-ghost" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Based in South Africa</span>
+            <span class="meta-line" aria-hidden="true"></span>
+            <span>Building for Africa &amp; the world</span>
+          </div>
         </div>
 
-        <di class="hero-content">
-            <div class="left-hero-content">
-
-                <h1><b><a href="https://behance.net/amadibethel" target="_blank">.Architect</a></b></h1>
-                <p><b>UX/UI Architect</b> with a passion for designing aesthetical and functional digital
-                    products that enhance user experiences.
-                </p>
-
+        <div class="hero-visual" aria-label="Bethel Amadi profile">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-card" data-tilt>
+            <div class="card-top" aria-hidden="true">
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-label">/bethel-amadi</span>
             </div>
-            <div class="right-hero-content">
-                <h1><b><a href="https://github.com/amadibethel" target="_blank">Engineer.</a></b></h1>
-                <p><b>Software/Data/Security Engineer</b> who focuses on writing clean, elegant, maintainable,
-                    secured, and
-                    efficient
-                    codes.</p>
+            <div class="profile-frame portrait-stage">
+              <picture>
+                <source srcset="./assets/Profile_Pic.jpg" type="image/jpeg">
+                <img src="./assets/Profile_Pic.png" alt="Bethel Amadi" width="800" height="800" fetchpriority="high" decoding="async" data-profile-img>
+              </picture>
+              <div class="profile-fallback" aria-hidden="true">BA</div>
+              <div class="portrait-fx" aria-hidden="true"></div>
+              <div class="portrait-scan" aria-hidden="true"></div>
+              <div class="portrait-glare" aria-hidden="true"></div>
+              <div class="hud-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="hud-badge" aria-hidden="true"><span class="hud-dot"></span>AI // ARCHITECT</div>
+              <div class="profile-glow" aria-hidden="true"></div>
             </div>
-            </div>
+            <a class="card-info" href="#capabilities">
+              <div>
+                <span class="mini-label">CURRENT FOCUS</span>
+                <strong>Agentic AI + Intelligent Automation</strong>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="floating-chip chip-ai"><span aria-hidden="true">✦</span> AI Agents</div>
+          <div class="floating-chip chip-product"><span aria-hidden="true">◈</span> Product Architecture</div>
+          <div class="floating-chip chip-code"><span aria-hidden="true">&lt;/&gt;</span> Systems Engineering</div>
+        </div>
+      </div>
 
+      <div class="container proof-strip" aria-label="Professional focus areas">
+        <span>AI Engineering</span><span class="proof-sep" aria-hidden="true"></span>
+        <span>Agentic Automation</span><span class="proof-sep" aria-hidden="true"></span>
+        <span>Product Design</span><span class="proof-sep" aria-hidden="true"></span>
+        <span>Software Systems</span><span class="proof-sep" aria-hidden="true"></span>
+        <span>Digital Products</span>
+      </div>
     </section>
-    <footer class="footer">
-        <div class="footer-content">
-            <p>&copy; 2025 Klonix Technologies. All rights reserved.</p>
-            <p>Designed by Engr. Bethel Amadi</p>
-        </div>
-        <div class="social-media">
-            <a href="https://www.linkedin.com/in/amadibethel/" target="_blank">LinkedIn</a>
-            <a href="https://instagram.com/itsgodfada" target="_blank">Instagram</a>
-            <a href="https://www.twitter.com/itsgodfada" target="_blank">Twitter</a>
-        </div>
-    </footer>
-</body>
 
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Selected work</span>
+            <h2>From idea to <span class="gradient-text">working system.</span></h2>
+          </div>
+          <p>I work across product strategy, UX, engineering and AI automation — connecting the pieces that turn ambitious ideas into useful products.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-paybot" aria-hidden="true">
+              <div class="visual-window">
+                <div class="window-bar"><span></span><span></span><span></span></div>
+                <div class="mock-ui">
+                  <div class="mock-label">PAYBOT</div>
+                  <div class="mock-title">Intelligent payments,<br>conversationally.</div>
+                  <div class="mock-row"><span>Payment intent</span><b>₦150,000</b></div>
+                  <div class="mock-row"><span>Agent status</span><b class="live">● Verified</b></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">01 / AI + FinTech</div>
+              <h3>PayBot</h3>
+              <p>An AI-assisted payment experience combining conversational interaction, Paystack transactions and a Supabase-backed application layer.</p>
+              <div class="tags"><span>Next.js</span><span>Anthropic</span><span>Supabase</span><span>Paystack</span></div>
+              <a href="https://github.com/amadibethel/PayBot_Agent" target="_blank" rel="noopener noreferrer" class="text-link">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-ivote" aria-hidden="true">
+              <div class="network-grid"></div>
+              <div class="node node-a">VOTE</div>
+              <div class="node node-b">ID</div>
+              <div class="node node-c">CHAIN</div>
+              <div class="connection c1"></div><div class="connection c2"></div><div class="connection c3"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">02 / CivicTech</div>
+              <h3>iVote</h3>
+              <p>A decentralized election platform concept focused on identity, transparency and electoral integrity.</p>
+              <div class="tags"><span>TypeScript</span><span>Blockchain</span><span>CivicTech</span></div>
+              <a href="https://github.com/amadibethel/iVote" target="_blank" rel="noopener noreferrer" class="text-link">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-ekoryde" aria-hidden="true">
+              <div class="route route-a"></div><div class="route route-b"></div><div class="route route-c"></div>
+              <div class="map-pin pin-a">●</div><div class="map-pin pin-b">●</div>
+              <div class="map-label">EkoRyde</div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">03 / Mobility</div>
+              <h3>EkoRyde</h3>
+              <p>An AI + blockchain-powered ride-sharing concept exploring greener mobility and decentralized transportation.</p>
+              <div class="tags"><span>AI</span><span>Blockchain</span><span>Mobility</span></div>
+              <a href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer" class="text-link">Project context <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-onetap" aria-hidden="true">
+              <div class="id-card">
+                <div class="id-chip"></div>
+                <div class="id-lines"><span></span><span></span><span></span></div>
+                <b>ONETAP AFRICA</b>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">04 / Identity + FinTech</div>
+              <h3>OneTap Africa</h3>
+              <p>A universal identity and digital access concept designed around financial inclusion across African markets.</p>
+              <div class="tags"><span>Identity</span><span>FinTech</span><span>Product Strategy</span></div>
+              <a href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer" class="text-link">Explore more work <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-voice" aria-hidden="true">
+              <div class="waveform"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="voice-caption">AUDIBLY / AI TTS</div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">05 / AI + Accessibility</div>
+              <h3>Audibly</h3>
+              <p>An AI text-to-speech product concept focused on making digital content more accessible through voice.</p>
+              <div class="tags"><span>Generative AI</span><span>TTS</span><span>Accessibility</span></div>
+              <a href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer" class="text-link">Explore more work <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-currency" aria-hidden="true">
+              <div class="currency-card">
+                <small>GF CONVERTER</small>
+                <strong>₦</strong><span>→</span><strong>$</strong>
+                <div>NGN&nbsp;&nbsp;⇄&nbsp;&nbsp;USD&nbsp;&nbsp;⇄&nbsp;&nbsp;ZAR</div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">06 / Web Engineering</div>
+              <h3>GF Currency Converter</h3>
+              <p>A focused single-page application for fast currency conversion across common African and global currencies.</p>
+              <div class="tags"><span>TypeScript</span><span>SPA</span><span>UX</span></div>
+              <a href="https://github.com/amadibethel/GF-currency-converter" target="_blank" rel="noopener noreferrer" class="text-link">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-agentichr">
+            <div class="project-visual visual-agentichr" aria-hidden="true">
+              <div class="agentichr-shell">
+                <div class="agentichr-orbit orbit-a"></div>
+                <div class="agentichr-orbit orbit-b"></div>
+                <div class="agentichr-core">
+                  <span class="agentichr-core-label">AGENTICHR</span>
+                  <strong>AI<br>RECRUITMENT</strong>
+                  <small>Agents + workflows + talent</small>
+                </div>
+                <span class="agentichr-node node-candidate">CANDIDATES</span>
+                <span class="agentichr-node node-role">ROLES</span>
+                <span class="agentichr-node node-agent">AI AGENTS</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-kicker">07 / Agentic AI + Recruitment</div>
+              <h3>AgenticHR</h3>
+              <p>An agentic AI recruitment platform concept designed to help startups and growing companies source, assess and coordinate talent across Product, Engineering, GTM, DevOps, Cybersecurity and Project Management.</p>
+              <div class="tags"><span>Agentic AI</span><span>Recruitment</span><span>Automation</span><span>GTM</span></div>
+              <a href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer" class="text-link">Explore the platform work <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-action">
+          <a class="button button-ghost" href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer">View all projects on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">What I build</span>
+            <h2>One problem. <span class="gradient-text">Multiple layers.</span></h2>
+          </div>
+          <p>My advantage is working across the full product surface — from the experience people touch to the intelligent systems operating underneath it.</p>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability">
+            <span class="cap-number" aria-hidden="true">01</span>
+            <div class="cap-icon" aria-hidden="true">✦</div>
+            <h3>AI &amp; Agentic Systems</h3>
+            <p>AI agents, LLM applications, MCP, Vector Databases, RAG workflows, tool use, multi-agent patterns and intelligent automation.</p>
+            <ul>
+              <li>AI agents &amp; orchestration</li>
+              <li>RAG &amp; knowledge systems</li>
+              <li>LLM application architecture</li>
+              <li>Workflow automation</li>
+            </ul>
+          </article>
+          <article class="capability">
+            <span class="cap-number" aria-hidden="true">02</span>
+            <div class="cap-icon" aria-hidden="true">◈</div>
+            <h3>Product Engineering</h3>
+            <p>Translating business problems into coherent product systems, user journeys and scalable technical foundations.</p>
+            <ul>
+              <li>Product strategy</li>
+              <li>UX/UI &amp; design systems</li>
+              <li>System architecture</li>
+              <li>Technical product planning</li>
+            </ul>
+          </article>
+          <article class="capability">
+            <span class="cap-number" aria-hidden="true">03</span>
+            <div class="cap-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Software Engineering</h3>
+            <p>Building maintainable applications and APIs with a focus on clean architecture, reliability and useful outcomes.</p>
+            <ul>
+              <li>Full-stack development</li>
+              <li>API &amp; backend engineering</li>
+              <li>Database systems</li>
+              <li>Cloud-ready applications</li>
+            </ul>
+          </article>
+          <article class="capability">
+            <span class="cap-number" aria-hidden="true">04</span>
+            <div class="cap-icon" aria-hidden="true">⌁</div>
+            <h3>AI &amp; Automation</h3>
+            <p>Connecting tools, data and decisions into workflows that reduce repetitive work and improve operational velocity.</p>
+            <ul>
+              <li>n8n / Make / Zapier</li>
+              <li>API integrations</li>
+              <li>Business process automation</li>
+              <li>AI-powered workflows</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="stack-panel">
+          <div class="stack-intro">
+            <span class="eyebrow">Technology landscape</span>
+            <p>Tools I use to move from concept to production.</p>
+          </div>
+          <div class="stack-list">
+            <span>Python</span><span>TypeScript</span><span>JavaScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Supabase</span><span>PostgreSQL</span><span>OpenAI</span><span>Anthropic</span><span>LangChain</span><span>RAG</span><span>MCP</span><span>n8n</span><span>Make</span><span>GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-frame portrait-stage" data-tilt>
+            <picture>
+              <source srcset="./assets/Profile_Pic.jpg" type="image/jpeg">
+              <img src="./assets/Profile_Pic.png" alt="Bethel Amadi portrait" width="800" height="800" loading="lazy" decoding="async" data-profile-img>
+            </picture>
+            <div class="profile-fallback large" aria-hidden="true">BA</div>
+            <div class="portrait-fx" aria-hidden="true"></div>
+            <div class="portrait-scan" aria-hidden="true"></div>
+            <div class="portrait-glare" aria-hidden="true"></div>
+            <div class="hud-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="hud-badge hud-badge-alt" aria-hidden="true"><span class="hud-dot"></span>SYS // 01</div>
+          </div>
+          <div class="about-note">
+            <span>DESIGN PRINCIPLE</span>
+            <strong>“Build the system behind the experience.”</strong>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow">About Bethel</span>
+          <h2>An engineer who thinks in <span class="gradient-text">systems.</span></h2>
+          <p>I’m a multidisciplinary technology professional whose work sits at the intersection of artificial intelligence, software engineering, product design and automation.</p>
+          <p>My journey began in Industrial Physics and evolved through digital product design, software and computer systems engineering, business and AI-focused learning. Today, I focus on designing intelligent products and automation systems that connect technology to real operational problems.</p>
+          <p>Through <strong><a class="inline-link" href="https://klonix-tech.vercel.app" target="_blank" rel="noopener noreferrer">Klonix Technologies</a></strong>, I’m building toward a practice where product thinking, engineering discipline and emerging AI capabilities work together — particularly for businesses and technology ecosystems across Africa.</p>
+
+          <div class="about-facts">
+            <div><strong>7+</strong><span>Years across product &amp; technology</span></div>
+            <div><strong>AI</strong><span>Current engineering focus</span></div>
+            <div><strong>SA</strong><span>Based in South Africa</span></div>
+          </div>
+
+          <div class="about-actions">
+            <a class="button button-primary" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">View professional profile <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">The journey</span>
+            <h2>Learning. Building. <span class="gradient-text">Evolving.</span></h2>
+          </div>
+          <p>A nonlinear path — deliberately built across physics, design, software, business and artificial intelligence.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-year">2002</span>
+            <div>
+              <h3>Technology begins with curiosity</h3>
+              <p>Started the academic journey in Industrial Physics, developing a foundation in analytical and scientific thinking.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2017+</span>
+            <div>
+              <h3>Deep technical transition</h3>
+              <p>Intensified software, digital product and engineering learning while building practical technology experience.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2024–25</span>
+            <div>
+              <h3>Product systems in the real world</h3>
+              <p>Expanded work across FinTech, CivicTech, mobility, education, product design and software engineering.</p>
+            </div>
+          </div>
+          <div class="timeline-item active">
+            <span class="timeline-year">2026</span>
+            <div>
+              <h3>Agentic AI becomes the frontier</h3>
+              <p>Focused on AI engineering, agentic automation, RAG, multi-agent systems and AI-assisted software development.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">NEXT</span>
+            <div>
+              <h3>Build intelligent infrastructure for Africa</h3>
+              <p>Turning accumulated product and engineering experience into resilient AI-powered systems that can scale beyond individual applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="writing">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Thinking in public</span>
+            <h2>Ideas behind the <span class="gradient-text">builds.</span></h2>
+          </div>
+          <a class="text-link desktop-link" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">Read more on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <!-- TODO: Replace each href below with the direct URL to the published LinkedIn article/post -->
+        <div class="article-grid">
+          <a class="article-card" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">
+            <span>AI / SYSTEMS</span>
+            <h3>Designing Multi-Agent Systems: Architecting Collaborative Intelligence</h3>
+            <p>Exploring how multiple specialized agents can collaborate within an intelligent system.</p>
+            <strong>View on LinkedIn <span aria-hidden="true">↗</span></strong>
+          </a>
+          <a class="article-card" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">
+            <span>AI / ENGINEERING</span>
+            <h3>The Future of Agentic Automation Engineering</h3>
+            <p>How automation is moving from deterministic workflows toward systems that can reason, decide and act.</p>
+            <strong>View on LinkedIn <span aria-hidden="true">↗</span></strong>
+          </a>
+          <a class="article-card" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">
+            <span>AI / DEVELOPMENT</span>
+            <h3>AI-Assisted Development Experience</h3>
+            <p>What changes when engineers work alongside tools such as Cursor, Claude Code and other AI-native development environments.</p>
+            <strong>View on LinkedIn <span aria-hidden="true">↗</span></strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="container cta-inner">
+        <div>
+          <span class="eyebrow">Have a problem worth solving?</span>
+          <h2>Let’s build something <span class="gradient-text">intelligent.</span></h2>
+          <p>Whether you need an AI workflow, product architecture, software system or a technical partner for a new idea, let’s start with the problem.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="button button-primary button-large" href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">Start a conversation <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost button-large" href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer">See the code <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="ba-ftr-ink" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="48%" stop-color="#00e5ff"/>
+                  <stop offset="100%" stop-color="#a78bfa"/>
+                </linearGradient>
+              </defs>
+              <path d="M10 54 L54 10" stroke="#00e5ff" stroke-opacity="0.18" stroke-width="1.4"/>
+              <g stroke="url(#ba-ftr-ink)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 46 V18 H25 C29.5 18 32 20.5 32 24.4 C32 27.6 29.6 30 25.8 30.6 C30.4 31.2 33 34 33 38.2 C33 42.8 29.6 46 24.6 46 H13 Z"/>
+                <path d="M13 30.8 H25"/>
+                <path d="M35.5 46 L44 18 L52.5 46"/>
+                <path d="M38.8 37 H49.6" stroke="#00e5ff"/>
+              </g>
+              <circle cx="52" cy="13.5" r="2.4" fill="#00e5ff"/>
+            </svg>
+          </span>
+          <span><strong>Bethel Amadi</strong><small>AI Systems &amp; Product Engineering</small></span>
+        </a>
+        <p class="footer-note">Designing intelligent products. Engineering resilient systems. Building for Africa &amp; the world.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/amadibethel" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/amadibethel/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.behance.net/amadibethel" target="_blank" rel="noopener noreferrer">Behance</a>
+        <a href="https://www.instagram.com/itsgodfada" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://x.com/itsgodfada" target="_blank" rel="noopener noreferrer">X.com</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Bethel Amadi. All rights reserved.</span>
+      <span>Klonix Technologies</span>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
 </html>
