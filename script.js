@@ -32,6 +32,20 @@
     link.addEventListener("click", () => setMenuOpen(false));
   });
 
+  // Logo (header + footer) -> back to home: smooth scroll to top and clear any #hash
+  document.querySelectorAll("[data-home-link]").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+      event.preventDefault();
+      setMenuOpen(false);
+      const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+  });
+
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && navMenu?.classList.contains("open")) {
       setMenuOpen(false, { restoreFocus: true });
